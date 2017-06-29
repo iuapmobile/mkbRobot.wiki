@@ -21,7 +21,7 @@ apiKey:每一个机器人都有且仅有一个唯一的apiKey
             var url = "https://123.103.9.206/kb"        
         }      
         $.ajax({    
-            type : "get",    
+            type : "post",    
             dataType : "json",       
             url : url + "/mkb/s",    
             data : {      
