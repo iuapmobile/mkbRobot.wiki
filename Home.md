@@ -1,0 +1,40 @@
+### 参数URL　
+http://123.103.9.206:7100/kb/mkb/s
+
+https://123.103.9.206/kb/mkb/s
+
+
+### 参数
+q:表示发送给后台的内容
+apiKey:每一个机器人都有且仅有一个唯一的apiKey
+
+### 返回值为json字符串
+自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用    
+其格式为：
+
+
+
+### js示例代码
+    
+        var url = "https://123.103.9.206/kb"       
+        if(location.protocal.indexOf("https")==0){       
+            var url = "https://123.103.9.206/kb"        
+        }      
+        $.ajax({    
+            type : "get",    
+            dataType : "json",       
+            url : url + "/mkb/s",    
+            data : {      
+                q : "移动开发平台",//要查询的内容，查询全部写"*:*",          
+                apiKey : "60f3deba47794a50a04f980046b31158"   
+            },    
+            success : function(data) {    
+                debugger;    
+                public_curAllData = public_curAllData.concat(data.response.docs);    
+                renderRobotResponse(data, $li);    
+            },    
+            error : function(res) {    
+                var data = data_demo;    
+                renderRobotResponse(data, $li);    
+            }    
+        });    
