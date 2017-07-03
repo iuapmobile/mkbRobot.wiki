@@ -24,15 +24,16 @@ apiKey:每一个机器人都有且仅有一个唯一的apiKey
         $.ajax({    
             type : "post",    
             dataType : "json",       
-            url : url + "/mkb/s",    
+            url : url + "/mkb/s",//后台请求url    
             data : {      
                 q : "移动开发平台",//要查询的内容，查询全部写"*:*",          
-                apiKey : "60f3deba47794a50a04f980046b31158"   
+                apiKey : "60f3deba47794a50a04f980046b31158"//每一个租户的apiKey   
             },    
             success : function(data) {    
-                debugger;    
-                public_curAllData = public_curAllData.concat(data.response.docs);    
-                renderRobotResponse(data, $li);    
+                debugger;  
+                var botResponse = data.response.botResponse;      
+                var doc = data.response.docs;      
+                    
             },    
             error : function(res) {    
                 var data = data_demo;    
