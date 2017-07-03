@@ -31,7 +31,7 @@ apiKey:每一个机器人都有且仅有一个唯一的apiKey
             },    
             success : function(data) {    
                 debugger;  
-                var botResponse = data.response.botResponse;      
+                var botResponse = data.response.botResponse;//机器人回答内容          
                 var doc = data.response.docs;      
                     
             },    
