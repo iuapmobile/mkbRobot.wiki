@@ -7,6 +7,7 @@ https://123.103.9.206/kb/mkb/QuerySimilarQById
 
 ### 参数说明  
 * id : 必选字段，每个问答都有一个唯一的id 
+*apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey
 ### 返回值
 返回值为json对应的字符串        
 自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
@@ -14,19 +15,21 @@ https://123.103.9.206/kb/mkb/QuerySimilarQById
     
     {     
         "response": {
-            "docs": [{
+             "q":"你好",
+             "a":"我很好"
+            "qs": [{  //相似问法
                   "question":"为儿童认为",//问题
-                   "answer":"人人人人人人人",//答案
+                   "qid":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3", 
                     "qtype":"",
                     "createTime":"2017-07-05 09:11:46.0",//创建时间
                     "updateTime":"2017-07-05 09:11:46.0",//更新时间
-                   "id":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"//每个问题id
+                     "id":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"//每个问题id
              },{},{}]
          },
          "responseHeader": {},
      }
      其中，    
-     docs代表请求的数据列表
+     qs代表相似问法列表
      
      
  
