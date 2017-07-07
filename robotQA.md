@@ -62,9 +62,9 @@ https://123.103.9.206/kb/mkb/s
             "id": "0f5a6f00-816e-4102-b872-4aff34c35f2d",
             "title": "iUAP Mobile 全产品介绍",
             "descript": "介绍关于iUAP Mobile平台架构、功能模块、组件、性能、EMM、MA、开发工具、运维部署、系统安全、高可用高并发、
-                        服务管理等相关知识和技术。",
+             服务管理等相关知识和技术。",
             "url": "http://ncc-ys-prod-oss-01.oss-cn-
-beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20%E5%85%A8%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.pdf"
+ beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20%E5%85%A8%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.pdf"
         },{
             "descriptImg": "",
             "createTime": "2017-06-26 10:40:24.0",
@@ -81,7 +81,10 @@ beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20%E5%85
             "updateTime": "2017-06-26 11:25:00.0",
             "id": "8ed4e79d-594f-4f26-bf04-6361e0e4b4c5",
             "title": "移动平台概述",
-            "descript": "用友iuap mobile移动应用平台是涵盖企业移动应用开发、管理、安全、整合等全生命周期的统一平台，是支持WEB、混合式和原生应用程序类型的移动应用平台，支持广泛的开放性、标准化和跨平台能力。由用友的核心研发团队，从2003年起开始，一步步研究、完善而成的。2010年，研发出移动应用运行平台，2012年推出正式的iuap mobile V1.0，至目前的iuap mobile V3.0。iuap mobile面向的客户群体，也不仅仅是企业开发者，还包括各行业组织，或有移动开发需求的个人开发者。",
+            "descript": "用友iuap mobile移动应用平台是涵盖企业移动应用开发、管理、安全、整合等全生命周期的统一平台，是支持WEB、混合
+                    式和原生应用程序类型的移动应用平台，支持广泛的开放性、标准化和跨平台能力。由用友的核心研发团队，从2003年起开始，
+                    一步步研究、完善而成的。2010年，研发出移动应用运行平台，2012年推出正式的iuap mobile V1.0，至目前的iuap mobile 
+                     V3.0。iuap mobile面向的客户群体，也不仅仅是企业开发者，还包括各行业组织，或有移动开发需求的个人开发者。",
             "url": "http://mobile.yyuap.com/UAPMobile/new/static/instruction.html?cid=18&url=18.md"
         },{
             "descriptImg": "",
@@ -126,7 +129,8 @@ beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20%E5%85
             "updateTime": "2017-06-26 10:40:21.0",
             "id": "2ad5a23f-9fa3-4ea7-b88e-3dad8504a38a",
             "title": "MA介绍",
-            "descript": "介绍关于MA的用途、产品定位、平台特性、应用开发方式、技术架构、运维部署、日志管理、多版本管理、应用集成等相关信息。",
+            "descript": "介绍关于MA的用途、产品定位、平台特性、应用开发方式、技术架构、运维部署、日志管理、多版本管理、应用集成等相
+                    关信息。",
             "url": "http://ncc-ys-prod-oss-01.oss-cn-beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/MA%E4%BB%8B%E7%BB%8D.pdf"
         },{
             "descriptImg": "",
@@ -135,7 +139,8 @@ beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20%E5%85
             "updateTime": "2017-06-26 11:25:00.0",
             "id": "d2ed4084-e532-45eb-b300-af7a7d0c3d5b",
             "title": "移动平台小知识问答【第一季】",
-            "descript": "Summer框架不支持可视化预览，为什么要通过Chrome进行查看页面？智能代码提示相比很多IDE功能有些弱？请问除了支持打包加原生壳并且有部分现成的UI组件可以通过Cordova跟原生交互外还有什么优势？",
+            "descript": "Summer框架不支持可视化预览，为什么要通过Chrome进行查看页面？智能代码提示相比很多IDE功能有些弱？请问除了支
+                     持打包加原生壳并且有部分现成的UI组件可以通过Cordova跟原生交互外还有什么优势？",
             "url": "http://mobile.yyuap.com/UAPMobile/new/static/instruction.html?cid=18&url=2c948d0859ab90d5015aa8b6337b000c.md"
         },{
             "descriptImg": "",
@@ -226,7 +231,11 @@ beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20%E5%85
             "id": "fd3062a6-2960-46e3-861e-8a352954964c",
             "title": "2017集成平台产品总体介绍V2.0",
             "descript": "主要说明了在2017年中集成平台的变化",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-beijing.aliyuncs.com/%E9%9B%86%E6%88%90%E5%B9%B3%E5%8F%B0/MDM/2017%E9%9B%86%E6%88%90%E5%B9%B3%E5%8F%B0%E4%BA%A7%E5%93%81%E6%80%BB%E4%BD%93%E4%BB%8B%E7%BB%8DV2.0.pdf"
+            "url": "http://ncc-ys-prod-oss-01.oss-cn-
+  
+  
+  beijing.aliyuncs.com/%E9%9B%86%E6%88%90%E5%B9%B3%E5%8F%B0/MDM/2017%E9%9B%86%E6%88%90%E5%B9%B3%E5%8F%B0%E4%BA%A7%E5%93%81%E
+                            6%80%BB%E4%BD%93%E4%BB%8B%E7%BB%8DV2.0.pdf"
         },{
             "descriptImg": "",
             "createTime": "2017-06-26 10:40:26.0",
