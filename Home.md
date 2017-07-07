@@ -42,19 +42,19 @@ https://123.103.9.206/kb/mkb/s
 详细的response结构说明如下：    
      
     {
+        "responseHeader": {
+            "QTime": 0,
+            "param": {
+                "q": "移动",
+                "indent": "on",
+                "wt": "json"
+            },
+            "status": 0
+        },
         "response": {
             "botResponse": {
                 "code": 100000,
                 "text": "你想找移动平台吧？"
-            },
-            "responseHeader": {
-                "QTime": 0,
-                "param": {
-                    "q": "移动",
-                    "indent": "on",
-                    "wt": "json"
-                },
-                "status": 0
             },
             "docs": [{
                 "descriptImg": "",
