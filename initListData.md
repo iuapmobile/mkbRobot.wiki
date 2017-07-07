@@ -55,7 +55,7 @@ https://123.103.9.206/kb/mkb/s
             "botResponse": {
                 "code": 100000,
                 "text": "你想找移动平台吧？"
-            },
+            },       
             "docs": [{
                 "descriptImg": "",
                 "createTime": "2017-06-26 10:40:21.0",
