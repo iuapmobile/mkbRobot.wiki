@@ -36,28 +36,19 @@ https://123.103.9.206/kb/mkb/QueryAllQA
 * application/x-www-form-urlencoded 
 * application/json 
 
-### js示例代码
-    
-        var url = "https://123.103.9.206/kb"       
-        if(location.protocal.indexOf("https")==0){       
-            var url = "https://123.103.9.206/kb"        
-        }      
+### js示例代码    
         $.ajax({    
-            type : "post",    
+            type : "get",    
             dataType : "json",       
-            url : url + "/mkb/s",//后台请求url    
+            url : "http://123.103.9.206:7100/kb/mkb/QueryAllQA",//后台请求url    
             data : {      
-                "q" : "移动开发平台",//要查询的内容，查询全部写"*:*",          
-                "apiKey" : "60f3deba47794a50a04f980046b31158",//每一个租户的apiKey   
-                "buserid": "123456"
+                "apiKey" : "8001",//每一个租户的apiKey   
             },    
             success : function(data) {    
-                debugger;  
-                var botResponse = data.response.botResponse;//机器人回答内容          
-                var doc = data.response.docs;//机器人推荐的内容列表      
+              //alert("数据获取成功");   
                     
             },    
             error : function(res) {    
-                  
+                  //alert(JSON.stringify(res));
             }    
         });    
