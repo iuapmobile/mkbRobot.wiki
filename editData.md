@@ -1,1 +1,55 @@
-//这是编辑
+### 请求服务的地址　
+分为http调用和https调用两大类，分别为：    
+http://123.103.9.206:7100/kb/mkb/QuerySimilarQById   
+或    
+https://123.103.9.206/kb/mkb/QuerySimilarQById   
+
+
+### 参数说明  
+* id : 必选字段，每个问答都有一个唯一的id 
+### 返回值
+返回值为json对应的字符串        
+自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
+其格式为：
+    
+    {     
+        "response": {
+            "docs": [{
+                  "question":"为儿童认为",//问题
+                   "answer":"人人人人人人人",//答案
+                    "qtype":"",
+                    "createTime":"2017-07-05 09:11:46.0",//创建时间
+                    "updateTime":"2017-07-05 09:11:46.0",//更新时间
+                   "id":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"//每个问题id
+             },{},{}]
+         },
+         "responseHeader": {},
+     }
+     其中，    
+     docs代表请求的数据列表
+     
+     
+ 
+    
+### 提交的数据的Content-Type
+目前支持两大类：
+* application/x-www-form-urlencoded 
+* application/json 
+
+### js示例代码    
+        $.ajax({    
+            type : "get",    
+            dataType : "json",       
+            url : "http://123.103.9.206:7100/kb/mkb/QuerySimilarQById",//后台请求url    
+            data : {      
+                "apiKey" : "8001",//每一个租户的apiKey 
+                "id":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"//每个问答唯一
+            },    
+            success : function(data) {    
+              //alert("数据获取成功");   
+                    
+            },    
+            error : function(res) {    
+                  //alert(JSON.stringify(res));
+            }    
+        });    
