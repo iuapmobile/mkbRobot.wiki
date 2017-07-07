@@ -25,17 +25,17 @@ https://123.103.9.206/kb/mkb/addQA
 * application/json 
 
 ### js示例代码    
-  $.ajaxSettings.traditional=true;
- $.ajax({
-   url:"http://123.103.9.206:7100/kb/mkb/addQA",
-   data: {"q":"你好吗","a":"好","qs":["Hellow","hi"],"apiKey":"8001"},
-   type:'post',
-   dataType:'json',
-   success:function(data){
-   // alert("创建成功"); 								   										        
-    },
-     error:function(data){
- 	   alert(JSON.stringify(data));//弹窗	 						              
-     }
+      $.ajaxSettings.traditional=true;
+      $.ajax({
+            url:"http://123.103.9.206:7100/kb/mkb/addQA",
+            data: {"q":"你好吗","a":"好","qs":["Hellow","hi"],"apiKey":"8001"},
+            type:'post',
+            dataType:'json',
+            success:function(data){
+                // alert("创建成功"); 								   										        
+             },
+            error:function(data){
+ 	        alert(JSON.stringify(data));//弹窗	 						              
+             }
  			   
- });
+        });
