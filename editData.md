@@ -13,21 +13,30 @@ https://123.103.9.206/kb/mkb/QuerySimilarQById
 自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
 其格式为：
     
-    {     
-        "response": {
-             "q":"你好",
-             "a":"我很好"
-            "qs": [{  //相似问法
-                  "question":"为儿童认为",//问题
-                   "qid":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3", 
-                    "qtype":"",
-                    "createTime":"2017-07-05 09:11:46.0",//创建时间
-                    "updateTime":"2017-07-05 09:11:46.0",//更新时间
-                     "id":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"//每个问题id
-             },{},{}]
-         },
-         "responseHeader": {},
-     }
+       {
+            "createBy":"",
+            "qs":[
+                   {"question":"同仁堂杯",
+                    "id":"dffa19f5-aa23-4f24-99a3-2b6023ebc353",
+                    "qid":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"
+                   },
+                   {"question":"隐隐约约有意义",
+                    "id":"f1b0d5c0-29bd-4da6-bed1-933c7f8c8a4d",
+                   "qid":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"
+                   },
+                   {"question":"而问题",
+                    "id":"f2e4dffd-13c9-42c5-8e52-c5fbfde31fcc",
+                    "qid":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"
+                   }
+                 ],
+                 "question":"为儿童认为",
+                 "answer":"人人人人人人人",
+                  "qtype":"",
+                  "createTime":"2017-07-05 09:11:46.0",
+                   "updateBy":"",
+                   "updateTime":"2017-07-05 09:11:46.0",
+                  "id":"1a0f636d-1bba-469e-b680-06e4bcfb5ef3"
+           }
      其中，    
      qs代表相似问法列表
      
