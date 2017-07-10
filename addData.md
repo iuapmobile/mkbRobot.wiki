@@ -1,9 +1,9 @@
 ### 请求服务的地址　
-分为http调用和https调用两大类，分别为：    
+目前支持http和https的调用，分别为：        
+   
 http://123.103.9.206:7100/kb/mkb/addQA  
 或    
 https://123.103.9.206/kb/mkb/addQA  
-
 
 ### 参数说明
 * q : 必选字段，表示发送给后端新增的问题
@@ -13,10 +13,18 @@ https://123.103.9.206/kb/mkb/addQA
 *
 ### 返回值
 返回值为json对应的字符串        
-自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
+请求端自行转成json即可，例如可以使用前端框架辅助进行转化成json，方便使用     
 其格式为：
     
-    {"response":{"docs":[]},"responseHeader":{"status":"0"}}
+    {
+        "response":{
+            "docs":[]
+        },
+        "responseHeader":{
+            "status":"0"
+        }
+    }
+       
      其中，    
      responseHeader.status代表提交成功的状态  
 ### 提交的数据的Content-Type
