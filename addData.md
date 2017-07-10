@@ -29,7 +29,7 @@ https://123.103.9.206/kb/mkb/addQA
      responseHeader.status代表提交成功的状态  
 ### 提交的数据的Content-Type
 目前支持两大类：
-* application/x-www-form-urlencoded 
+* application/x-www-form-urlencoded （推荐）
 * application/json 
 
 ### js示例代码    
