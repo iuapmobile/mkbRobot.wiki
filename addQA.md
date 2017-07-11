@@ -17,7 +17,7 @@ https://123.103.9.206/kb/mkb/addQA
     
     {
         "response":{
-            "docs":[]
+            “id”:"1e1ef2e6-32b5-43db-b416-6b792667c820"
         },
         "responseHeader":{
             "status":"0"
@@ -25,7 +25,9 @@ https://123.103.9.206/kb/mkb/addQA
     }
        
      其中，    
-     responseHeader.status代表提交成功的状态  
+     response.id表示持久化后的数据的id
+     responseHeader.status代表提交是否成功的状态，0表示成功，100表示重复  
+
 ### 提交的数据的Content-Type
 目前支持两大类：
 * application/x-www-form-urlencoded （推荐）
