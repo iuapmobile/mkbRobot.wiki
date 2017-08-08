@@ -1,3 +1,11 @@
+https://aiserver.yonyoucloud.com/kb/mkb2/html/crud/qatop.html
+＃［重要通知］服务地址升级，接口不变
+原    
+http://123.103.9.206:7100/kb/    
+升级为      
+https://aiserver.yonyoucloud.com/kb/    
+     
+
 1. ### [ robot应答请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
 1. ### [ 初始列表请求服务](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
 1. ### [新增QA数据服务](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
