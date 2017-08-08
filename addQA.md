@@ -1,9 +1,9 @@
 ### 请求服务的地址　
 目前支持http和https的调用，分别为：        
    
-http://123.103.9.206:7100/kb/mkb/addQA  
+http://aiserver.yonyoucloud.com/kb/mkb/addQA  
 或    
-https://123.103.9.206/kb/mkb/addQA  
+https://aiserver.yonyoucloud.com/kb/mkb/addQA  
 
 ### 参数说明
 * q : 必选字段，表示发送给后端新增的问题
