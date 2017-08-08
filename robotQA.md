@@ -1,9 +1,6 @@
-### 请求服务的地址　
-分为http调用和https调用两大类，分别为：    
-http://123.103.9.206:7100/kb/mkb/s   
-或    
-https://123.103.9.206/kb/mkb/s  
-
+### 问答请求服务的地址　
+https://aiserver.yonyoucloud.com/kb/s       
+支持http和https
 
 ### 参数说明  
 *q : 必选字段，表示发送给后台的内容,例如“今天天气”,如果查询全部为*:*
