@@ -1,9 +1,9 @@
 ### 请求服务的地址　
 目前支持http和https的调用，分别为：        
    
-http://123.103.9.206:7100/kb/mkb/DelQA  
+http://aiserver.yonyoucloud.com/kb/mkb/DelQA  
 或    
-https://123.103.9.206/kb/mkb/DelQA  
+https://aiserver.yonyoucloud.com/kb/mkb/DelQA  
 
 ### 参数说明
 * id : 必选字段，表示发送给后端该QA的id
