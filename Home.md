@@ -1,5 +1,5 @@
-https://aiserver.yonyoucloud.com/kb/mkb2/html/crud/qatop.html
-＃［重要通知］服务地址升级，接口不变
+
+#［重要通知］服务地址升级，接口不变
 原    
 http://123.103.9.206:7100/kb/    
 升级为      
