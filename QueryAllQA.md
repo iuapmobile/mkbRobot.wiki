@@ -1,9 +1,8 @@
 ### 请求服务的地址　
 分为http调用和https调用两大类，分别为：    
-http://123.103.9.206:7100/kb/mkb/QueryAllQA   
+http://aiserver.yonyoucloud.com/kb/mkb/QueryAllQA   
 或    
-https://123.103.9.206/kb/mkb/QueryAllQA  
-
+https://aiserver.yonyoucloud.com/kb/mkb/QueryAllQA  
 
 ### 参数说明  
 * apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey    
