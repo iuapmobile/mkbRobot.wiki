@@ -1,8 +1,8 @@
 ### 请求服务的地址　
 分为http调用和https调用两大类，分别为：    
-http://123.103.9.206:7100/kb/mkb/QuerySimilarQById   
+http://aiserver.yonyoucloud.com/kb/mkb/QuerySimilarQById   
 或    
-https://123.103.9.206/kb/mkb/QuerySimilarQById   
+https://aiserver.yonyoucloud.com/kb/mkb/QuerySimilarQById   
 
 
 ### 参数说明  
