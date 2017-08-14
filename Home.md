@@ -4,13 +4,13 @@ http://123.103.9.206:7100/kb/
 ### ［正式］服务器地址      
 https://aiserver.yonyoucloud.com/kb/                
 ### [bot系统功能清单](https://github.com/iuapmobile/mkbRobot/wiki/bot%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%89%B9%E5%BE%81%E6%B8%85%E5%8D%95)
-
-1. ### [ robot应答请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
-1. ### [获取所有QA列表服务－QueryAllQA](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
-1. ### [新增QA服务－addQA](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
-1. ### [删除QA服务－DelQA](https://github.com/iuapmobile/mkbRobot/wiki/DelQA)
-1. ### [获取相似问法服务－QuerySimilarQById](https://github.com/iuapmobile/mkbRobot/wiki/QuerySimilarQById)
-1. ### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
+### [bot系统API接口]
+1. #### [ robot应答请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
+1. #### [获取所有QA列表服务－QueryAllQA](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
+1. #### [新增QA服务－addQA](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
+1. #### [删除QA服务－DelQA](https://github.com/iuapmobile/mkbRobot/wiki/DelQA)
+1. #### [获取相似问法服务－QuerySimilarQById](https://github.com/iuapmobile/mkbRobot/wiki/QuerySimilarQById)
+1. #### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
 
 
 
