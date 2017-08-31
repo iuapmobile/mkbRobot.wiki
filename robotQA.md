@@ -6,16 +6,20 @@ https://aiserver.yonyoucloud.com/kb/s
 * q : 必选字段，表示发送给后台的内容,例如“今天天气”,如果查询全部为*:*
 * apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey
 * buserid : 非必须字段，是开发者给自己用户进行分配的唯一标识。开发者可自行按照要求设置userid。只有在一些涉及到上下文的功能场景中需要传入该字段，如天气、火车、航班查询，需要多轮对话，每一次对话之间都存在着上下文关联性。
-返回值
+### 提交的数据的Content-Type
+目前支持两大类：
+* application/x-www-form-urlencoded 
+* application/json 
 ### 返回值
 返回值为json对应的字符串        
 自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
-其格式为：
+其格式为：     
     
      {     
      "response": {
         "numFound": 252,
         "start": 0,
+        "rows": 10,
         "botResponse": {
             "code": 100000,
             "text": "你想找移动平台吧？"
@@ -32,21 +36,29 @@ https://aiserver.yonyoucloud.com/kb/s
         "status": 0
         }
      }
-     其中，    
-     response.botResponse代表机器人的回答,text字段为回答的内容    
-     docs代表机器人根据问题做出点推荐内容
-     详细的response结构说明如下：
+
+
+     其中，包含两大部分responseHeader和response。        
+     response.botResponse代表机器人的回答，其中：
+         text字段为回答的内容，    
+         code字段为状态码     
+     response.docs代表机器人根据问题做出的推荐内容 
+     response.numFound代表服务器端总共找到相关结果的数量
+     response.start代表相关性结果开始的索引值
+     response.rows代表返回多少结果数量，如果不指定，默认为10    
+ 
+     responseHeader详细结构说明如下：     
      {
-    "responseHeader": {
-        "QTime": 0,
-        "param": {
-            "q": "移动",
-            "indent": "on",
-            "wt": "json"
-        },
-        "status": 0
-    },
-    "response": {
+         "responseHeader": {
+             "QTime": 0,
+             "param": {
+                 "q": "移动",
+                 "indent": "on",
+                 "wt": "json"
+             },
+         "status": 0
+     },
+     "response": {
         "botResponse": {
             "code": 100000,
             "text": "你想找移动平台吧？"
@@ -245,10 +257,7 @@ https://aiserver.yonyoucloud.com/kb/s
      
  
     
-### 提交的数据的Content-Type
-目前支持两大类：
-* application/x-www-form-urlencoded 
-* application/json 
+
 
 ### js示例代码    
         var url = "https://123.103.9.206/kb"       
