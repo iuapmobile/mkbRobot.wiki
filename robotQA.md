@@ -22,7 +22,9 @@ https://aiserver.yonyoucloud.com/kb/s
         "rows": 10,
         "botResponse": {
             "code": 100000,
-            "text": "你想找移动平台吧？"
+            "text": "你想找移动平台吧？",
+            "kbid": 0,//取值范围 0或1，0代表基础日常知识库，1代表专业知识库1
+            intent: {"action": "callphone", "name": "姚磊"}
         },
         "docs": [{},{},{}]
      },
