@@ -1,17 +1,19 @@
-### 是否进行推荐
+### 获取租户配置信息
+
+#### 是否进行推荐
 该服务可以通过获取租户信息api来获取是否开启bot推荐功能
 http://aiserver.yonyoucloud.com/kb/mkb/QueryTenant    
 支持http和https         
 
-### 参数说明  
+##### 参数说明  
 * apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey
 
-### 提交的数据的Content-Type
+##### 提交的数据的Content-Type
 目前支持两大类：
 * application/x-www-form-urlencoded 
 * application/json 
 
-### 返回值
+##### 返回值
 返回值为json对应的字符串        
 自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
 其格式为：     
@@ -30,7 +32,7 @@ http://aiserver.yonyoucloud.com/kb/mkb/QueryTenant
     
 
 
-### js示例代码    
+##### js示例代码    
                
       $.ajax({    
         type : "post",    
