@@ -41,7 +41,7 @@ http://aiserver.yonyoucloud.com/kb/mkb/QueryTenant
         },    
         success : function(data) {    
             debugger;  
-            var tdata = data.response.data;       
+            var tdata = data.response.data[0];       
             var flag = tdata.recommended.;//机器人是否开始推荐服务      
                 
         },    
