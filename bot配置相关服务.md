@@ -1,6 +1,6 @@
 ### 获取租户配置信息
 
-#### *是否进行推荐
+#### 1.是否进行推荐
 该服务可以通过获取租户信息api来获取是否开启bot推荐功能
 http://aiserver.yonyoucloud.com/kb/mkb/QueryTenant    
 支持http和https         
