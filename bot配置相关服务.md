@@ -31,10 +31,7 @@ http://aiserver.yonyoucloud.com/kb/mkb/QueryTenant
 
 
 ### js示例代码    
-        var url = "https://123.103.9.206/kb"       
-       if(location.protocal.indexOf("https")==0){       
-        var url = "https://123.103.9.206/kb"        
-      }      
+               
       $.ajax({    
         type : "post",    
         dataType : "json",       
