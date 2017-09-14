@@ -1,4 +1,12 @@
 ---
+id: addons     
+title: Add-Ons    
+permalink: docs/addons.html    
+---
+
+`React.addons` entry point is deprecated as of React v15.5. The add-ons have moved to separate modules, and some of them have been deprecated.
+
+---
 id: jsx-in-depth
 title: JSX In Depth
 permalink: docs/jsx-in-depth.html
