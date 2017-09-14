@@ -15,6 +15,8 @@
     * #### [获取知识库相似问法服务－QuerySimilarQById](https://github.com/iuapmobile/mkbRobot/wiki/QuerySimilarQById)
     * #### [获取置顶QA－QATop](https://github.com/iuapmobile/mkbRobot/wiki/api_QATop)
     * #### [设置置顶QA－SetIsTop](https://github.com/iuapmobile/mkbRobot/wiki/api_SetIsTop)
+    * #### [获取bot是否开启推荐－GetBotIsRecommended](https://github.com/iuapmobile/mkbRobot/wiki/api_GetBotIsRecommended)
+    * #### [设置bot关闭推荐功能－SetBotIsRecommended](https://github.com/iuapmobile/mkbRobot/wiki/api_SetBotIsRecommended)
 1. ### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
 
 
