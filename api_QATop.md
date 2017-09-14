@@ -10,13 +10,16 @@ https://aiserver.yonyoucloud.com/kb/mkb/QATop
 * top : 可选，表示返回最热门的前top条问题
 
 ### 返回值
-返回值为json对应的字符串        
-请求端自行转成json即可，例如可以使用前端框架辅助进行转化成json，方便使用     
+返回值为json对应的字符串，转为JSON对象后结构如下：         
 其格式为：
     
     {
         "response":{
-            “id”:"1e1ef2e6-32b5-43db-b416-6b792667c820"
+            “docs”:[
+                {...},
+                {...},
+                {...}
+            ]
         },
         "responseHeader":{
             "status":"0"
@@ -24,8 +27,8 @@ https://aiserver.yonyoucloud.com/kb/mkb/QATop
     }
        
      其中，    
-     response.id表示持久化后的数据的id
-     responseHeader.status代表提交是否成功的状态，0表示成功，100表示重复  
+     response.docs表示返回的结果，类型为JSON数组
+     responseHeader.status代表提交是否成功的状态，0表示成功  
 
 ### 提交的数据的Content-Type
 目前支持两大类：
@@ -43,10 +46,10 @@ https://aiserver.yonyoucloud.com/kb/mkb/QATop
             type:'post',
             dataType:'json',
             success:function(data){
-                // alert("创建成功"); 								   										        
+                								   										        
             },
             error:function(data){
- 	        alert(JSON.stringify(data));//弹窗	 						              
+ 	      	 						              
             }
  			   
         });
