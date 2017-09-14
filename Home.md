@@ -5,7 +5,7 @@
    *［正式］服务器地址           
        https://aiserver.yonyoucloud.com/kb/                
 1. ### bot系统功能清单
-[点击这里](https://github.com/iuapmobile/mkbRobot/wiki/bot%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%89%B9%E5%BE%81%E6%B8%85%E5%8D%95)
+       [bot系统功能清单](https://github.com/iuapmobile/mkbRobot/wiki/bot%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%89%B9%E5%BE%81%E6%B8%85%E5%8D%95)    
 1. ### bot系统知识库开放API
     1. #### [ robot应答请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
     1. #### [获取知识库所有QA列表服务－QueryAllQA](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
