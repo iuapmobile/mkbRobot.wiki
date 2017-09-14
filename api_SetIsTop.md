@@ -15,14 +15,14 @@ https://aiserver.yonyoucloud.com/kb/mkb/SetIsTop
 其格式为：
     
     {
-        "response":{
-            “docs”:[
+        "response": {
+            “docs”: [
                 {...},
                 {...},
                 {...}
             ]
         },
-        "responseHeader":{
+        "responseHeader": {
             "status":"0"
         }
     }
@@ -42,9 +42,9 @@ https://aiserver.yonyoucloud.com/kb/mkb/SetIsTop
             url:"http://aiserver.yonyoucloud.com/kb/mkb/SetIsTop",
             data: {    
                 
-                "apiKey":"xxxxxxxxxxxxxxxxxxxx",
-                "id":"xxxxxxxxxxxxxxxxxxxxx",
-                "istop":1,
+                "apiKey" : "xxxxxxxxxxxxxxxxxxxx",
+                "id" : "xxxxxxxxxxxxxxxxxxxxx",
+                "istop" : 1,
             },
             type:'post',
             dataType:'json',
