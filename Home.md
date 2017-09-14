@@ -11,7 +11,9 @@ https://aiserver.yonyoucloud.com/kb/
 1. #### [新增知识库QA服务－addQA](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
 1. #### [删除知识库QA服务－DelQA](https://github.com/iuapmobile/mkbRobot/wiki/DelQA)
 1. #### [获取知识库相似问法服务－QuerySimilarQById](https://github.com/iuapmobile/mkbRobot/wiki/QuerySimilarQById)
-1. #### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
+1. #### [获取置顶QA－QATop](https://github.com/iuapmobile/mkbRobot/wiki/api_QATop)
+1. #### [设置置顶QA－SetIsTop](https://github.com/iuapmobile/mkbRobot/wiki/api_SetIsTop)
+* ### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
 
 
 
