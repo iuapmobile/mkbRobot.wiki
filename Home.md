@@ -1,19 +1,20 @@
-* [bot体验地址请点击这里](http://123.103.9.206:7100/kb/mkb2/html/app_robot/robot2_momo.html)
-* ### ［测试］服务地址地址
-http://123.103.9.206:7100/kb/    
-* ### ［正式］服务器地址      
-https://aiserver.yonyoucloud.com/kb/                
-* ### bot系统功能清单
+1. ### [bot体验地址请点击这里](http://123.103.9.206:7100/kb/mkb2/html/app_robot/robot2_momo.html)
+1. ### 服务地址
+   *［测试］服务地址地址    
+       http://123.103.9.206:7100/kb/    
+   *［正式］服务器地址           
+       https://aiserver.yonyoucloud.com/kb/                
+1. ### bot系统功能清单
 [点击这里](https://github.com/iuapmobile/mkbRobot/wiki/bot%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%89%B9%E5%BE%81%E6%B8%85%E5%8D%95)
-* ### bot系统知识库开放API
-1. #### [ robot应答请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
-1. #### [获取知识库所有QA列表服务－QueryAllQA](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
-1. #### [新增知识库QA服务－addQA](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
-1. #### [删除知识库QA服务－DelQA](https://github.com/iuapmobile/mkbRobot/wiki/DelQA)
-1. #### [获取知识库相似问法服务－QuerySimilarQById](https://github.com/iuapmobile/mkbRobot/wiki/QuerySimilarQById)
-1. #### [获取置顶QA－QATop](https://github.com/iuapmobile/mkbRobot/wiki/api_QATop)
-1. #### [设置置顶QA－SetIsTop](https://github.com/iuapmobile/mkbRobot/wiki/api_SetIsTop)
-* ### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
+1. ### bot系统知识库开放API
+    1. #### [ robot应答请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
+    1. #### [获取知识库所有QA列表服务－QueryAllQA](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
+    1. #### [新增知识库QA服务－addQA](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
+    1. #### [删除知识库QA服务－DelQA](https://github.com/iuapmobile/mkbRobot/wiki/DelQA)
+    1. #### [获取知识库相似问法服务－QuerySimilarQById](https://github.com/iuapmobile/mkbRobot/wiki/QuerySimilarQById)
+    1. #### [获取置顶QA－QATop](https://github.com/iuapmobile/mkbRobot/wiki/api_QATop)
+    1. #### [设置置顶QA－SetIsTop](https://github.com/iuapmobile/mkbRobot/wiki/api_SetIsTop)
+1. ### [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
 
 
 
