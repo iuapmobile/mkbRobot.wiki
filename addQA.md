@@ -10,6 +10,7 @@ https://aiserver.yonyoucloud.com/kb/mkb/addQA
 * s : 必选字段，表示发送给后端新增的答案
 * qs : 可选字段（array），表示发送给后端相似问法的字符串数组
 * istop : 可选字段，取值范围0或1，表示是否置顶，设置置顶为1，取消置顶为0
+* ext_scope : 可选字段，取值范围是 personinside 或 “”，该参数不存在或为空串，表示全员可见，该参数为personinside，表示仅内部人员可见
 * apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey    
 ### 返回值
 返回值为json对应的字符串        
