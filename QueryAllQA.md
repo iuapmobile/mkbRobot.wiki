@@ -5,7 +5,9 @@ http://aiserver.yonyoucloud.com/kb/mkb/QueryAllQA
 https://aiserver.yonyoucloud.com/kb/mkb/QueryAllQA  
 
 ### 参数说明  
-* apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey    
+* apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey 
+* rows : 可选字段，默认是10，知识库中从start开始的记录数
+* start : 可选字段，默认是0，知识库中QA的索引值
 ### 返回值
 返回值为json对应的字符串        
 自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
