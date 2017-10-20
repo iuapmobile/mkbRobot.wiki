@@ -1,6 +1,9 @@
 ### 问答请求服务的地址　
 https://aiserver.yonyoucloud.com/kb/mkb/s        
-支持http和https
+支持http和https，即
+http://aiserver.yonyoucloud.com/kb/mkb/s      
+
+
 
 ### 参数说明  
 * q : 必选字段，表示发送给后台的内容,例如“今天天气”,如果查询全部为*:*
