@@ -1,5 +1,5 @@
 ### 问答请求服务的地址　
-https://aiserver.yonyoucloud.com/kb/s       
+https://aiserver.yonyoucloud.com/kb/mkb/s        
 支持http和https
 
 ### 参数说明  
