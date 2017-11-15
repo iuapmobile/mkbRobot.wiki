@@ -1,4 +1,4 @@
-1. ### [bot体验地址请点击这里](http://123.103.9.206:7100/kb/mkb2/html/app_robot/robot2_momo.html)
+1. ### [bot体验地址请点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/html/app_robot/robot2_web.html)
 1. ### 服务地址
    *［测试］服务地址地址    
        http://123.103.9.206:7100/kb/    
