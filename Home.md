@@ -1,8 +1,9 @@
-1. ### [bot体验地址请点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/html/app_robot/robot2_web.html)
+1. ### bot体验地址
+   * [请点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/html/app_robot/robot2_web.html)
 1. ### 服务地址
-   *［测试］服务地址地址    
+   * 测试服务地址地址    
        http://123.103.9.206:7100/kb/    
-   *［正式］服务器地址           
+   * 正式服务器地址           
        https://aiserver.yonyoucloud.com/kb/                
 1. ### bot系统功能清单
       [bot系统功能清单](https://github.com/iuapmobile/mkbRobot/wiki/bot%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%89%B9%E5%BE%81%E6%B8%85%E5%8D%95)  
