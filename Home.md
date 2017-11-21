@@ -11,6 +11,8 @@
 # API服务地址   
   * 正式服务器地址           
        [https://aiserver.yonyoucloud.com/kb/](https://aiserver.yonyoucloud.com/kb/)                
+# 知识库地址
+   知识库[点击这里登陆]体验(https://aiserver.yonyoucloud.com/kb/mkb2/login.html)
 # bot系统功能清单
 知识库的获取（含分页）
 知识库的新增
