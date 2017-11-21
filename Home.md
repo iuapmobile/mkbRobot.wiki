@@ -34,8 +34,6 @@ bot问答
    * #### [获取bot当前是否开启推荐功能－GetBotIsRecommended](https://github.com/iuapmobile/mkbRobot/wiki/api_GetBotIsRecommended)
    * #### [设置bot是否开启推荐功能－SetBotIsRecommended](https://github.com/iuapmobile/mkbRobot/wiki/api_SetBotIsRecommended)
 
-# [云市场UE设计](https://pro.modao.cc/app/cDCKnr3A4huVZH5pCb5Rrf8R2OssCdt#screen=s18608e5f85149848027900)
-
 
 
 
