@@ -1,21 +1,21 @@
 ### 问答请求服务的地址　
-https://aiserver.yonyoucloud.com/kb/mkb/s        
-支持http和https，即
-http://aiserver.yonyoucloud.com/kb/mkb/s      
+        
+支持http和https方式，即    
+https://aiserver.yonyoucloud.com/kb/mkb/s    
+ http://aiserver.yonyoucloud.com/kb/mkb/s      
 
 
 
 ### 参数说明  
-* q : 必选字段，表示发送给后台的内容,例如“今天天气”,如果查询全部为*:*
-* apiKey : 必选字段，每一个机器人都有且仅有一个唯一的apiKey
-* buserid : 非必须字段，是开发者给自己用户进行分配的唯一标识。开发者可自行按照要求设置userid。只有在一些涉及到上下文的功能场景中需要传入该字段，如天气、火车、航班查询，需要多轮对话，每一次对话之间都存在着上下文关联性。
+* q : `必选字段`，表示发送给后台的内容,例如“今天天气”,如果查询全部为*:*
+* apiKey : `必选字段`，每一个机器人都有且仅有一个唯一的apiKey
+* userid : `非必须字段`，是开发者给自己用户进行分配的唯一标识。开发者可自行按照要求设置userid。只有在一些涉及到上下文的功能场景中需要传入该字段，如某些场景机器人和每一个用户聊天时，会带有不同的情感情绪的。和A用户可能在开玩笑，和B用户在吵架，我们不能把机器人的不同情绪是针对具体某一个用户的。另外、如天气、火车、航班查询，需要多轮对话，每一次对话之间都存在着上下文关联性。
 ### 提交的数据的Content-Type
 目前支持两大类：
 * application/x-www-form-urlencoded 
 * application/json 
 ### 返回值
-返回值为json对应的字符串        
-自行转成json即可，可以使用前端框架辅助进行转化成json，以方便使用     
+返回值为json对应的字符串，客户端可自行转成json对象以方便使用。     
 其格式为：     
     
      {     
@@ -26,10 +26,10 @@ http://aiserver.yonyoucloud.com/kb/mkb/s
         "botResponse": {
             "code": 100000,
             "text": "你想找移动平台吧？",
-            "kbid": 0,//取值范围 0或1，0代表基础日常知识库，1代表专业知识库1
-            intent: {"action": "callphone", "name": "姚磊"}
+            "kbid": 0,//取值范围 0或1，0代表基础默认通用的社会知识库，1代表你的专业知识库1
+            "intent": {"action": "callphone", "name": "姚磊"}
         },
-        "docs": [{},{},{}]
+        "docs": [{...},{...},{...}]
      },
      "responseHeader": {
         "QTime": 0,
