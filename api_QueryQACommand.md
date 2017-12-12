@@ -36,7 +36,7 @@
                 "updateTime": "2017-12-09 12:27:09.0",    
                 "id": "3ea4e44c-cc8b-4892-9b68-58225cca3e38",    
                 "qid": "88ff66a6-dc94-4c09-a40c-ed17a95c80dc",        
-                "ktype": ""    
+                "ktype": "command"    
             },    
             {    
                 "createBy": "",    
@@ -60,7 +60,7 @@
                 "updateTime": "2017-12-09 12:27:09.0",    
                 "id": "8526b8f1-2e3f-4722-9265-e6322905264d",    
                 "qid": "88ff66a6-dc94-4c09-a40c-ed17a95c80dc",    
-                "ktype": "command"    
+                "ktype": ""    
             },    
             {    
                 "createBy": "",    
@@ -72,7 +72,7 @@
                 "updateTime": "2017-12-09 12:27:09.0",    
                 "id": "cb9751be-a364-4330-9043-82869174059d",    
                 "qid": "88ff66a6-dc94-4c09-a40c-ed17a95c80dc",    
-                "ktype": "command"    
+                "ktype": ""    
             }    
         ]    
       },    
