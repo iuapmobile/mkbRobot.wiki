@@ -1,4 +1,4 @@
-### 请求说明
+### 请求API说明
 `http://aiserver.yonyoucloud.com/kb/mkb/QueryQACommand`     
 `https://aiserver.yonyoucloud.com/kb/mkb/QueryQACommand`     
 获取所有命令唤醒定义
