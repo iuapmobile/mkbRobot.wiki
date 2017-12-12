@@ -2,6 +2,8 @@
 `http://aiserver.yonyoucloud.com/kb/mkb/QueryQACommand`     
 `https://aiserver.yonyoucloud.com/kb/mkb/QueryQACommand`     
 获取所有命令唤醒定义
+### 请求类型  
+支持`get`，`post`
 ### 参数说明  
 * apiKey : `必选字段`，每一个机器人都有且仅有一个唯一的apiKey     
 ### 提交的数据的Content-Type：
