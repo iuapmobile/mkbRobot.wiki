@@ -82,5 +82,26 @@
       }    
     }`    
       
-### 说明
-
+### js示例代码    
+      
+      $.ajax({    
+            url:"http://aiserver.yonyoucloud.com/kb/mkb/QueryQACommand",    
+            data: {        
+                "apiKey":"xxxxxxxxxxxxxxxxxxxx"    
+            },    
+            type:'post',    
+            dataType:'application/x-www-form-urlencoded',    
+            success:function(data){    
+                if(data.responseHeader.status == 0){    
+ 	      	     for(var i=0,len=data.response.docs.length;i<len;i++){    
+                         console.log("唤醒词：" + data.response.docs[i].question)；    
+                         console.log("定义时间：" + data.response.docs[i].createTime)；    
+                         console.log("");    
+                     }    
+                 }    	 								   										        
+            },
+            error:function(data){    
+                console.log("发生错误")	 			              
+            }    
+ 			   
+        });
