@@ -37,7 +37,8 @@ bot问答
    * #### [设置bot是否开启推荐功能－SetBotIsRecommended](https://github.com/iuapmobile/mkbRobot/wiki/api_SetBotIsRecommended)
 * #### [获取唤醒命令定义集合－QueryQACommand](https://github.com/iuapmobile/mkbRobot/wiki/api_QueryQACommand)
 
-
+# 智能能力解决方案
+* #### [聊天内容唤醒](https://github.com/iuapmobile/mkbRobot/wiki/botSkill_wakeUp)
 
 
 
