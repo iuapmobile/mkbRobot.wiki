@@ -39,7 +39,7 @@ bot问答
 
 # 智能能力解决方案
 * #### [聊天内容唤醒](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
-* #### [Web端URL集成方案](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8BWeb%E7%AB%AFURL%E9%9B%86%E6%88%90%E6%96%B9%E6%A1%88)
+* #### [Web端集成方案-URL集成](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8BWeb%E7%AB%AFURL%E9%9B%86%E6%88%90%E6%96%B9%E6%A1%88)
 
 
 
