@@ -26,7 +26,7 @@ bot问答
   *[bot系统功能清单](https://github.com/iuapmobile/mkbRobot/wiki/bot%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%89%B9%E5%BE%81%E6%B8%85%E5%8D%95)  
   
 # bot系统知识库开放API
-   * #### [bot请求服务](https://github.com/iuapmobile/mkbRobot/wiki/robotQA)
+   * #### [bot请求服务](https://github.com/iuapmobile/mkbRobot/wiki/api_Query)
    * #### [获取知识库所有QA－QueryAllQA](https://github.com/iuapmobile/mkbRobot/wiki/QueryAllQA)
    * #### [新增知识库QA－addQA](https://github.com/iuapmobile/mkbRobot/wiki/addQA)
    * #### [删除知识库QA－DelQA](https://github.com/iuapmobile/mkbRobot/wiki/DelQA)
