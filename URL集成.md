@@ -8,8 +8,8 @@
 # 集成步骤
 ## 1、正式服务器地址     
    [https://aiserver.yonyoucloud.com/xy/examples/workbench.html](https://aiserver.yonyoucloud.com/xy/examples/workbench.html) 
-## 2、参数
+## 2、加载参数
    * userid:
    * token:
-## 3、在window中注册workbenchTools
-## 4、通过workbenchTools打开原子服务
+   * tools:对象
+## 3、通过tools打开原子服务
