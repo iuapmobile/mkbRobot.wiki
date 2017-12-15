@@ -43,7 +43,7 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
      }
 
 
-     其中，包含两大部分responseHeader和response。        
+其中，包含两大部分responseHeader和response。        
      response.botResponse代表机器人的回答，其中：
          text字段为回答的内容，    
          code字段为状态码     
