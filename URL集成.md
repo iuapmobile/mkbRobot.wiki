@@ -13,10 +13,10 @@
 
 ## 2、通过iframe装载小友
    示例：
-   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html></iframe>`
+   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?username=username&token=token&expiration=expiration></iframe>`
 
 ## 3、装载参数
-   * namespace：xyimclient对象所在的名空间
+   * namespace：xyimclient对象所在的名空间，可选
    * username：IM用户
    * token：IM用户Token
    * expiration：Token过期时间
