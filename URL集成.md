@@ -13,7 +13,6 @@
 
 ## 2、通过iframe装载小友
    示例：
-
    `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html></iframe>`
 
 ## 2、装载参数
