@@ -22,22 +22,9 @@
    * expiration：Token过期时间
 
 ## 4、服务唤醒
+   * 注册wake方法：
+   `xyimclient.waker.on('wake', function）`
+   * 小友在分析到打开应用的操作时会回调wake方法
+   * 打开应用的操作由开发者在wake中完成
 
-`/**
- * 开发者代码示例
- * 开发者可以通过注册事件的方式，来响应唤醒
- * wake是小友框架提供的事件，用户可以通过wake事件来做唤醒逻辑，例如实现打开应用
- */
-xyimclient.waker.on('wake', function (ret) {
-    //ret.data是用户定义的唤醒命令参数
-    var json = JSON.parse(ret.data);
-    //title、appid、type都是用户自己在AI平台定义好的属性
-    if (json.title) {
-        console.log(json.title);
-    }
 
-    if (json.type == 'openApp') {
-        var aid = json.appid;
-        workbenchTools.openApp(aid);
-    }
-})`
