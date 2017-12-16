@@ -19,7 +19,7 @@
    * userId：做为IM登录用户，一般传入能标识用户唯一的字符串即可
 
 ## 3、通过iframe装载小友
-   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?userId=demo01></iframe>`
+   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?userId=demo1></iframe>`
 
 ## 4、服务唤醒
    * 注册wake方法：
