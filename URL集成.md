@@ -4,7 +4,7 @@
   * 支持元数据定义界面
 
 # 体验地址
-   同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
+   在新页签中同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
    * [体验用户1](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo1)
    * [体验用户2](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo2)
 
