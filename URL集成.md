@@ -9,7 +9,7 @@
    * [体验用户2](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo2)
 
 # 集成步骤
-## 1、加载moli.ichat.js
+## 1、加载moli.ichat.client.js
    `<script src="https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.client.js"></script>`
 
    需要修改时可将moli.ichat.client.js在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.client.js.zip)
