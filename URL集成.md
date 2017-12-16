@@ -14,12 +14,12 @@
 
    需要修改时可将moli.ichat.client.js在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.client.js.zip)
 
-## 2、通过iframe装载小友
-   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?userId=demo01></iframe>`
-
-## 3、装载参数
+## 2、装载UI参数
    * ns：xyimclient对象所在的名空间，xyimclient是在moli.ichat.client.js注册的对象，可选
    * userId：做为IM登录用户，一般传入能标识用户唯一的字符串即可
+
+## 3、通过iframe装载小友
+   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?userId=demo01></iframe>`
 
 ## 4、服务唤醒
    * 注册wake方法：
