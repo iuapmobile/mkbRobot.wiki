@@ -8,7 +8,7 @@
 
 # 集成步骤
 ## 1、加载moli.ichat.js
-   示例：
+   示例：     
    `<script src="../desktop/moli.ichat.js"></script>`
 
 ## 2、通过iframe装载小友
