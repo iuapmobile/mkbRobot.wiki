@@ -8,21 +8,19 @@
 
 # 集成步骤
 ## 1、加载moli.ichat.js
-   示例：     
-   `<script src="../desktop/moli.ichat.js"></script>`
+   示例：
+   `<script src="https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.js"></script>`
 
 ## 2、通过iframe装载小友
-   示例：    
-   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?username=username&token=token&expiration=expiration></iframe>`
+   示例：
+   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?username=yaoleib></iframe>`
 
 ## 3、装载参数
    * namespace：xyimclient对象所在的名空间，可选
-   * username：IM用户
-   * token：IM用户Token
-   * expiration：Token过期时间
+   * username：用户ID，唯一
 
 ## 4、服务唤醒
-   * 注册wake方法：    
+   * 注册wake方法：
    `xyimclient.waker.on('wake', function (ret) {}`
    * 小友在分析到打开应用的操作时会回调wake方法
    * 打开应用的操作由开发者在wake中完成
