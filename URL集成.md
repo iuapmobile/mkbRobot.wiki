@@ -12,7 +12,7 @@
 ## 1、加载moli.ichat.js
    `<script src="https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.client.js"></script>`
 
-   需要修改时可将moli.ichat.client.js在本地加载
+   需要修改时可将moli.ichat.client.js在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.client.js.zip)
 
 ## 2、通过iframe装载小友
    `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?userId=demo01></iframe>`
