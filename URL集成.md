@@ -10,11 +10,9 @@
 
 # 集成步骤
 ## 1、加载moli.ichat.js
-   地址：
    `<script src="https://aiserver.yonyoucloud.com/xy/desktop/moli.ichat.client.js"></script>`
 
 ## 2、通过iframe装载小友
-   地址：
    `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/desktop/aiable.html?userId=demo01></iframe>`
 
 ## 3、装载参数
