@@ -16,7 +16,7 @@
    需要修改时可将xiaoyou.client.js在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js.zip)
 
 ## 2、装载UI参数
-   * ns：xyimclient对象所在的名空间，xyimclient是在xiaoyou.client.js注册的对象，可选
+   * ns：xiaoyouClient对象所在的名空间，xiaoyouClient是在xiaoyou.client.js注册的对象，可选
    * userId：做为IM登录用户，传入能标识用户唯一的字符串即可
 
 ## 3、通过iframe装载小友
@@ -24,7 +24,7 @@
 
 ## 4、服务唤醒
    * 注册wake方法：
-   `xyimclient.waker.on('wake', function (ret) {}`
+   `xiaoyouClient.waker.on('wake', function (ret) {}`
    * 小友在分析到打开应用的操作时会回调wake方法
    * 打开应用的操作由开发者在wake中完成
    * ret.data是开发者在AI平台中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html)
