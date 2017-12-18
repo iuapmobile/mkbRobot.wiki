@@ -10,25 +10,27 @@
    * [体验用户2](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo2)
 
 # 集成步骤
-## 1. 嵌入小友交互页面
+## 嵌入小友交互页面
 小友url地址：    
    `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1`
-## 1. 加载小友js SDK
+    
+## 加载小友js SDK
 需引入xiaoyou.client.js，可按如下两种方式引入：    
-* 方式1:在线引入：
+* 方式1:在线引入：    
    `<script src="https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/js/xiaoyou.client.js"></script>`
-* 方式2:代码自行引入
+* 方式2:代码自行引入    
    可将xiaoyou.client.js下载在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js.zip)    
    可根据需要更改命名空间，避免全局污染。
-## 1. 参数说明
-通过
+    
+## url参数说明
+在嵌入url和引入js后，需要为小友指定必要参数。通过在url后追加key-value形式的参数，实现js与小友url之间的关联。
 * 参数ns：必选参数，带命名空间的xiaoyouClient对象（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
     xiaoyouclient.js默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。xiaoyouClient是在xiaoyou.client.js注册的对象，可选
 * 参数userId：必选参数，做为IM登录用户，传入能标识用户唯一的字符串即可
-
-
-
-## 1. 服务唤醒
+    
+## 实现服务唤醒     
+小友js SDK中的xiaoyouClient对象是开发者实现小友功能的js对象。小友通过xiaoyouClient对象提供来事件注册机制，并提供一些事件（例如：wake）供开发者注册回调到自己到方式内。    
+         
     
     xiaoyouClient.waker.on('wake', function (ret) {
         //ret.data是用户定义的唤醒命令参数
