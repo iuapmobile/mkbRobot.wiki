@@ -13,7 +13,7 @@
 # 集成步骤
 ## 1. 嵌入小友交互页面
 小友url地址：    
-   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1&ns=window.xiaoyouClient`
+   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1&xiaoyouClient=window.xiaoyouClient`
     
 ## 2. 加载小友js SDK
 需引入xiaoyou.client.js，可按如下两种方式引入：    
@@ -25,7 +25,7 @@
     
 ## 3. url参数说明
 在嵌入url和引入js后，需要为小友指定必要参数。通过在url后追加key-value形式的参数，实现js与小友url之间的关联。
-* 参数ns：可选参数，带命名空间的xiaoyouClient对象（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
+* 参数xiaoyouClient：可选参数，带命名空间的xiaoyouClient对象全称（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
     xiaoyouClient默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。
 * 参数userId：必选参数，做为IM登录用户，传入能标识用户唯一的字符串即可
     
