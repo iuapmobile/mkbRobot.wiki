@@ -4,11 +4,11 @@
   * 提供url和js sdk的方式供开发者使用
   * 小友UI交互页面支持在线元数据定制
   * 小友本身适配多端并提供多端协同能力
-
-# 体验地址
-   在新页签中同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
-   * [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo1)
-   * [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo2)
+      
+[^_^]: 体验地址
+   [^_^]:在新页签中同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
+   [^_^]: [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo1)
+   [^_^]: [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo2)
 
 # 集成步骤
 ## 1. 嵌入小友交互页面
