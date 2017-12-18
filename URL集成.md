@@ -41,7 +41,7 @@
 
 * 参数`userId`：`必选参数`，做为IM登录用户，传入能标识用户唯一的字符串即可
 * 参数`xiaoyouClient`：`必选参数`，带命名空间的xiaoyouClient对象全称（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
-    xiaoyouClient默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。
+    xiaoyouClient默认是在全局的，即通过window.xiaoyouClient访问。为避免全局污染，开发者可自行更改window为自己的命名空间。
     
 ## 4. 实现服务唤醒     
 小友js SDK中的xiaoyouClient对象是开发者实现小友功能的js对象。小友通过xiaoyouClient对象提供来事件注册机制，并提供一些事件（例如：wake）供开发者注册回调到自己到方式内。    
