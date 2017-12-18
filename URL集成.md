@@ -7,8 +7,8 @@
 
 # 体验地址
    在新页签中同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
-   * [体验用户1](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo1)
-   * [体验用户2](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo2)
+   * [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo1)
+   * [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo2)
 
 # 集成步骤
 ## 1. 嵌入小友交互页面
@@ -26,7 +26,7 @@
 ## 3. url参数说明
 在嵌入url和引入js后，需要为小友指定必要参数。通过在url后追加key-value形式的参数，实现js与小友url之间的关联。
 * 参数ns：必选参数，带命名空间的xiaoyouClient对象（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
-    xiaoyouclient.js默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。xiaoyouClient是在xiaoyou.client.js注册的对象，可选
+    xiaoyouClient默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。
 * 参数userId：必选参数，做为IM登录用户，传入能标识用户唯一的字符串即可
     
 ## 4. 实现服务唤醒     
