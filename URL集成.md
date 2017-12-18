@@ -19,10 +19,8 @@
 需引入xiaoyou.client.js，可按如下两种方式引入：    
 * 方式1:在线引入：    
 `<script src="https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js"></script>`  
-或    
-`<script src="https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.min.js"></script>`
 * 方式2:代码自行引入    
-可将xiaoyou.client.js下载在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js.zip)    
+可将xiaoyou.client.js下载在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js.zip)    
 说明：可根据需要更改命名空间，避免全局污染。
     
 ## 3. url参数说明
