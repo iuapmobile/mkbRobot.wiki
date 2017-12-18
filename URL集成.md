@@ -33,6 +33,7 @@
     
 ## 4. 实现服务唤醒     
 小友js SDK中的xiaoyouClient对象是开发者实现小友功能的js对象。小友通过xiaoyouClient对象提供来事件注册机制，并提供一些事件（例如：wake）供开发者注册回调到自己到方式内。    
+示例代码：    
          
     
     xiaoyouClient.waker.on('wake', function (ret) {
@@ -49,9 +50,10 @@
         }
     })
         
-* 小友在分析到打开应用的操作时会回调wake方法
-* 打开应用的操作由开发者在wake中完成
-* ret.data是开发者在AI平台中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html)
+* xiaoyouClient是小友js sdk中的对象，其中waker对象是用来注册唤醒回调函数的。
+* wake事件是小友对外提供的`唤醒`事件，凡是通过wake事件注册的function，都会被小友在响应唤醒时回调。
+* 在回调方法内开发者可以书写自己的逻辑，例如根据返回值ret.data打开不同的应用。
+* ret.data的结构是开发者在小友后台唤醒定制中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html),使用自己的账号和密码登陆即可，具体可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)。
 * ret.data的结构说明可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
 
