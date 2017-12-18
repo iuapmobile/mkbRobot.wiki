@@ -24,7 +24,7 @@
 
 ## 4、服务唤醒
    * 注册wake方法：
-   `xiaoyouClient.waker.on('wake', function (ret) {}`
+   `xiaoyouClient.waker.on('wake', function (ret) {});`
    * 小友在分析到打开应用的操作时会回调wake方法
    * 打开应用的操作由开发者在wake中完成
    * ret.data是开发者在AI平台中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html)
