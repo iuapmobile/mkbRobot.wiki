@@ -15,13 +15,26 @@
 小友url地址：    
    `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1&xiaoyouClient=window.xiaoyouClient`
     
-## 2. 加载小友js SDK
-需引入xiaoyou.client.js，可按如下两种方式引入：    
-* 方式1:在线引入：    
+## 2. 加载小友js sdk
+小友js sdk文件是xiaoyou.client.js，可按如下两种方式引入：    
+### 方式1 : 在线引入：    
 `<script src="https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js"></script>`  
-* 方式2:代码自行引入    
-可将xiaoyou.client.js下载在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js.zip)    
-说明：可根据需要更改命名空间，避免全局污染。
+### 方式2 : 本地引入    
+可将xiaoyou.client.js下载到本地自行加载，可以[点击这里](https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js.zip) 下载
+* xiaoyou.client.js支持import方式引入，例如        
+`import xiaoyouClient from 'api/xiaoyou.client.js'`      
+* script标签引用    
+    `<script src="xxx/xxx/xiaoyou.client.js"></script>`     
+    说明：可根据需要为xiaoyouClient指定命名空间，避免全局污染。默认xiaoyouClinet对象是window上的全局对象。    
+    具体更改命名空间的写法：在xiaoyou.client.js立即执行函数加命名空间参数即可。    
+    例如要给指定命名空间为xxx.yyy，代码如下：       
+         
+             
+        (function(ns){        
+	        .....         
+        })(xxx.yyy)    
+    
+    
     
 ## 3. url参数说明
 在嵌入url和引入js后，需要为小友指定必要参数。通过在url后追加key-value形式的参数，实现js与小友url之间的关联。
