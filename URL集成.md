@@ -13,7 +13,7 @@
 # 集成步骤
 ## 1. 嵌入小友交互页面
 小友url地址：    
-   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1`
+   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1&ns=window.xiaoyouClient`
     
 ## 2. 加载小友js SDK
 需引入xiaoyou.client.js，可按如下两种方式引入：    
