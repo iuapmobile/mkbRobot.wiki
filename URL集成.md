@@ -16,11 +16,13 @@
    需要修改时可将xiaoyou.client.js在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js.zip)
 
 ## 2、装载UI参数
-   * ns：xiaoyouClient对象所在的名空间，xiaoyouClient是在xiaoyou.client.js注册的对象，可选
-   * userId：做为IM登录用户，传入能标识用户唯一的字符串即可
+* ns：带命名空间的xiaoyouClient对象（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
+    xiaoyouclient.js默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。xiaoyouClient是在xiaoyou.client.js注册的对象，可选
+* userId：做为IM登录用户，传入能标识用户唯一的字符串即可
 
-## 3、通过iframe装载小友
-   `<iframe style="width: 800px;height: 533px;border: none" src="https://aiserver.yonyoucloud.com/xy/xiaoyou.html?userId=demo1></iframe>`
+## 3、嵌入集成小友
+小友url地址：    
+   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1`
 
 ## 4、服务唤醒
     
