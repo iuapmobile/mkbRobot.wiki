@@ -49,7 +49,7 @@
             workbenchTools.openApp(aid);
         }
     })
-        
+   代码说明：         
 * xiaoyouClient是小友js sdk中的对象，其中waker对象是用来注册唤醒回调函数的。
 * wake事件是小友对外提供的`唤醒`事件，凡是通过wake事件注册的function，都会被小友在响应唤醒时回调。
 * 在回调方法内开发者可以书写自己的逻辑，例如根据返回值ret.data打开不同的应用。
