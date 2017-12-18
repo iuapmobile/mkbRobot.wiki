@@ -24,7 +24,7 @@
 
 ## 4、服务唤醒
     
-`xiaoyouClient.waker.on('wake', function (ret) {
+    `xiaoyouClient.waker.on('wake', function (ret) {
     //ret.data是用户定义的唤醒命令参数
     var json = JSON.parse(ret.data);
     //title、appid、type都是用户自己在AI平台定义好的属性
@@ -36,7 +36,7 @@
         var aid = json.appid;
         workbenchTools.openApp(aid);
     }
-})`
+    })`
         
 * 小友在分析到打开应用的操作时会回调wake方法
 * 打开应用的操作由开发者在wake中完成
