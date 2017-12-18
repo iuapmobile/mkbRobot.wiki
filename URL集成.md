@@ -7,8 +7,8 @@
       
 # 体验地址
   在新页签中同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
-  [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo1)
-  [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo2)
+  * [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo1)
+  * [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo2)
 
 # 集成步骤
 ## 1. 嵌入小友交互页面
