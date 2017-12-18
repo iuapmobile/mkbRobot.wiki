@@ -52,5 +52,6 @@
 * 小友在分析到打开应用的操作时会回调wake方法
 * 打开应用的操作由开发者在wake中完成
 * ret.data是开发者在AI平台中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html)
+* ret.data的结构说明可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
 
