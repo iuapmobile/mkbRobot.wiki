@@ -10,21 +10,25 @@
    * [体验用户2](https://aiserver.yonyoucloud.com/xy/examples/workbench.html?userId=demo2)
 
 # 集成步骤
-## 1、加载xiaoyou.client.js
-   `<script src="https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js"></script>`
-
-   需要修改时可将xiaoyou.client.js在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js.zip)
-
-## 2、装载UI参数
-* ns：带命名空间的xiaoyouClient对象（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
-    xiaoyouclient.js默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。xiaoyouClient是在xiaoyou.client.js注册的对象，可选
-* userId：做为IM登录用户，传入能标识用户唯一的字符串即可
-
-## 3、嵌入集成小友
+## 1. 嵌入小友交互页面
 小友url地址：    
    `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1`
+## 1. 加载小友js SDK
+需引入xiaoyou.client.js，可按如下两种方式引入：    
+* 方式1:在线引入：
+   `<script src="https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/js/xiaoyou.client.js"></script>`
+* 方式2:代码自行引入
+   可将xiaoyou.client.js下载在本地加载，[下载地址](https://aiserver.yonyoucloud.com/xy/xiaoyou.client.js.zip)    
+   可根据需要更改命名空间，避免全局污染。
+## 1. 参数说明
+通过
+* 参数ns：必选参数，带命名空间的xiaoyouClient对象（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
+    xiaoyouclient.js默认是再全局window对象上。为避免全局污染，开发者可自行更改window为自己的命名空间。xiaoyouClient是在xiaoyou.client.js注册的对象，可选
+* 参数userId：必选参数，做为IM登录用户，传入能标识用户唯一的字符串即可
 
-## 4、服务唤醒
+
+
+## 1. 服务唤醒
     
     xiaoyouClient.waker.on('wake', function (ret) {
         //ret.data是用户定义的唤醒命令参数
