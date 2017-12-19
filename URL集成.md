@@ -40,6 +40,7 @@
 在嵌入url和引入js后，需要为小友指定必要参数。通过在url后追加key-value形式的参数，实现js与小友url之间的关联。
 
 * 参数`userId`：`必选参数`，做为IM登录用户，传入能标识用户唯一的字符串即可
+* 参数`apiKey`：`必选参数`，做为开通小友时给用户分配的唯一Key
 * 参数`xiaoyouClient`：`必选参数`，带命名空间的xiaoyouClient对象全称（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
     xiaoyouClient默认是在全局的，即通过window.xiaoyouClient访问。    
     为避免全局污染，开发者可自行更改window为自己的命名空间。
