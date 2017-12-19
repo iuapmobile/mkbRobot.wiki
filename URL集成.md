@@ -26,8 +26,8 @@
 * script标签引用    
     `<script src="xxx/xxx/xiaoyou.client.js"></script>`     
     说明：可根据需要为xiaoyouClient指定命名空间，避免全局污染。默认xiaoyouClinet对象是window上的全局对象。    
-    具体更改命名空间的写法：在xiaoyou.client.js立即执行函数加命名空间参数即可。    
-    例如要给指定命名空间为xxx.yyy，代码如下：       
+    具体更改命名空间的写法：在xiaoyou.client.js的最外层`立即执行函数`加`命名空间`参数即可。    
+    例如要将`xiaoyouClient`指定命名空间`xxx.yyy`变成`xxx.yyy.xiaoyouClient`，其做法的代码如下：       
          
              
         (function(ns){        
@@ -65,8 +65,8 @@
    代码说明：         
 * `xiaoyouClient`是小友js sdk中的对象，其中`waker`对象是用来注册唤醒回调函数的。
 * `wake`事件是小友对外提供的`唤醒`事件，凡是通过`wake`事件注册的function，都会被小友在响应唤醒时回调。
-* 在回调方法内开发者可以书写自己的逻辑，例如根据返回值ret.data打开不同的应用。
-* ret.data的结构是开发者在小友后台唤醒定制中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html),使用自己的账号和密码登陆即可，具体可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)。
-* ret.data的结构说明可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)。
+* 在`回调方法`内开发者可以书写自己的逻辑，例如根据返回值ret.data打开不同的应用。
+* `ret.data`的结构是开发者在`小友后台唤醒定制`中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html),使用自己的账号和密码登陆即可，具体可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)。
+* `ret.data`的结构说明可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)。
 
 
