@@ -44,16 +44,17 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
 
 
 其中，包含两大部分responseHeader和response。        
-     response.botResponse代表机器人的回答，其中：
-         text字段为回答的内容，    
-         code字段为状态码，10000代表本次回复是文本类型的回答，text是回答的内容；20000代表本次回答是一个链接（url）类型的回答，text是显示回答，这时会有一个url字段表示链接地址
-         url字段，`可选`，当code为20000时，才会出现该字段     
-     response.docs代表机器人根据问题做出的推荐内容 
-     response.numFound代表服务器端总共找到相关结果的数量
-     response.start代表相关性结果开始的索引值
-     response.rows代表返回多少结果数量，如果不指定，默认为10    
+     response.botResponse代表机器人的回答，其中：    
+         `text`,字段为回答的内容，     
+         `code`,机器人回复的状态码，取值范围10000|20000，默认没有，代表文本类型的回答，即等价于10000。10000代表本次回复是文本类型的回答，text是回答的内容；20000代表本次回答是一个链接（url）类型的回答，text是显示回答，这时会有一个url字段表示链接地址    
+         `url`，`可选`，一个链接地址，当code为20000时，才会出现该字段   
+             
+     response.docs代表机器人根据问题做出的推荐内容      
+     response.numFound代表服务器端总共找到相关结果的数量    
+     response.start代表相关性结果开始的索引值    
+     response.rows代表返回多少结果数量，如果不指定，默认为10        
  
-     responseHeader详细结构说明如下：     
+     responseHeader详细结构说明如下：         
      {
          "responseHeader": {
              "QTime": 0,
