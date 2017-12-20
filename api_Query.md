@@ -1,4 +1,4 @@
-### 问答请求服务的地址　
+# 问答请求服务的地址　
         
 支持http和https方式，即    
 https://aiserver.yonyoucloud.com/kb/mkb/s    
@@ -6,15 +6,16 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
 
 
 
-### 参数说明  
+# 参数说明  
 * q : `必选字段`，表示发送给后台的内容,例如“今天天气”,如果查询全部为*:*
 * apiKey : `必选字段`，每一个机器人都有且仅有一个唯一的apiKey
 * userid : `非必须字段`，是开发者给自己用户进行分配的唯一标识。开发者可自行按照要求设置userid。只有在一些涉及到上下文的功能场景中需要传入该字段，如某些场景机器人和每一个用户聊天时，会带有不同的情感情绪的。和A用户可能在开玩笑，和B用户在吵架，我们不能把机器人的不同情绪是针对具体某一个用户的。另外、如天气、火车、航班查询，需要多轮对话，每一次对话之间都存在着上下文关联性。
-### 提交的数据的Content-Type
+# 提交的数据的Content-Type
 目前支持两大类：
 * application/x-www-form-urlencoded 
 * application/json 
-### 返回值
+# 返回值
+## 返回值格式
 返回值为json对应的字符串，客户端可自行转成json对象以方便使用。     
 其格式为：     
     
@@ -42,13 +43,32 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
         }
      }
 
+## 返回值说明
+返回值包含两大部分`responseHeader`和`response`。   
+### responseHeader
+responseHeader详细结构说明如下：         
+          
+    {
+         "responseHeader": {
+             "QTime": 0,
+             "param": {
+                 "q": "移动",
+                 "indent": "on",
+                 "wt": "json"
+             },
+         "status": 0
+     },
 
-其中，包含两大部分responseHeader和response。        
+#### 返回值说明    
+`status`,请求状态码，0代表正确返回，非0代表不正确的返回。
+
+
+
+### response    
      response.botResponse代表机器人的回答，其中：    
          `text`,字段为回答的内容，     
          `code`,机器人回复的状态码，取值范围10000|20000，默认没有，代表文本类型的回答，即等价于10000。10000代表本次回复是文本类型的回答，text是回答的内容；20000代表本次回答是一个链接（url）类型的回答，text是显示回答，这时会有一个url字段表示链接地址    
          `url`，`可选`，一个链接地址，当code为20000时，才会出现该字段   
-             
      response.docs代表机器人根据问题做出的推荐内容      
      response.numFound代表服务器端总共找到相关结果的数量    
      response.start代表相关性结果开始的索引值    
@@ -266,7 +286,7 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
     
 
 
-### js示例代码    
+# js示例代码    
         var url = "https://123.103.9.206/kb"       
        if(location.protocal.indexOf("https")==0){       
         var url = "https://123.103.9.206/kb"        
