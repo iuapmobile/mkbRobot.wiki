@@ -43,10 +43,10 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
         }
      }
 
-## 返回值说明
+## 返回值说明    
 返回值包含两大部分`responseHeader`和`response`。   
-### responseHeader
-responseHeader详细结构说明如下：         
+### 返回值responseHeader
+* responseHeader详细结构说明如下：           
           
     {
          "responseHeader": {
@@ -59,13 +59,14 @@ responseHeader详细结构说明如下：
          "status": 0
      },
 
-#### 返回值说明    
+* 返回值说明      
 `status`,请求状态码，0代表正确返回，非0代表不正确的返回。
 
 
 
-### response    
-     response.botResponse代表机器人的回答，其中：    
+### 返回值response
+返回值说明     
+     response.botResponse代表机器人的回答，很重要！（再次强调，非常重要）其中：    
          `text`,字段为回答的内容，     
          `code`,机器人回复的状态码，取值范围10000|20000，默认没有，代表文本类型的回答，即等价于10000。10000代表本次回复是文本类型的回答，text是回答的内容；20000代表本次回答是一个链接（url）类型的回答，text是显示回答，这时会有一个url字段表示链接地址    
          `url`，`可选`，一个链接地址，当code为20000时，才会出现该字段   
@@ -74,18 +75,11 @@ responseHeader详细结构说明如下：
      response.start代表相关性结果开始的索引值    
      response.rows代表返回多少结果数量，如果不指定，默认为10        
  
-     responseHeader详细结构说明如下：         
-     {
-         "responseHeader": {
-             "QTime": 0,
-             "param": {
-                 "q": "移动",
-                 "indent": "on",
-                 "wt": "json"
-             },
-         "status": 0
-     },
-     "response": {
+response详细结构说明如下： 
+                       
+    
+    
+     {    
         "botResponse": {
             "code": 100000,
             "text": "你想找移动平台吧？"
@@ -280,12 +274,8 @@ responseHeader详细结构说明如下：
         "numFound": 252,
         "start": 0
     }
-}
-     
- 
     
-
-
+    
 # js示例代码    
         var url = "https://123.103.9.206/kb"       
        if(location.protocal.indexOf("https")==0){       
