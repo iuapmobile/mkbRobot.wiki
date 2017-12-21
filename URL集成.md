@@ -7,13 +7,13 @@
       
 # 体验地址
   在新页签中同时点开两个体验用户可以体验基于IM的智能推荐及多端协同
-  * [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo1)
-  * [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?userId=demo2)
+  * [体验用户1](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?username=demo1)
+  * [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?username=demo2)
 
 # 集成步骤
 ## 1. 嵌入小友交互页面
 小友url地址：    
-   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?userId=demo1&xiaoyouClient=window.xiaoyouClient`
+   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?username=demo1&xiaoyouClient=window.xiaoyouClient`
     
 ## 2. 加载小友js sdk
 小友js sdk文件是xiaoyou.client.js，可按如下两种方式引入：    
