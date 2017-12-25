@@ -11,45 +11,15 @@
   * [体验用户2](https://aiserver.yonyoucloud.com/xiaoyou/examples/workbench.html?username=demo2)
 
 # 集成步骤
-## 1. 嵌入小友交互页面
-小友url地址：    
-   `https://aiserver.yonyoucloud.com/xiaoyou/open/www/bs/html/xiaoyou.html?username=demo1&xiaoyouClient=window.xiaoyouClient`
+## 1. 初始化SDK时传入apiKey
     
-## 2. 加载小友js sdk
-小友js sdk文件是xiaoyou.client.js，可按如下两种方式引入：    
-### 方式1 : 在线引入：    
-`<script src="https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js"></script>`  
-### 方式2 : 本地引入    
-可将xiaoyou.client.js下载到本地自行加载，可以[点击这里](https://aiserver.yonyoucloud.com/xiaoyou/open/libs/xiaoyou.client/1.0.0/js/xiaoyou.client.js.zip) 下载
-* xiaoyou.client.js支持import方式引入，例如        
-`import xiaoyouClient from 'api/xiaoyou.client.js'`      
-* script标签引用    
-    `<script src="xxx/xxx/xiaoyou.client.js"></script>`     
-    说明：可根据需要为xiaoyouClient指定命名空间，避免全局污染。默认xiaoyouClinet对象是window上的全局对象。    
-    具体更改命名空间的写法：在xiaoyou.client.js的最外层`立即执行函数`加`命名空间`参数即可。    
-    例如要将`xiaoyouClient`指定命名空间`xxx.yyy`变成`xxx.yyy.xiaoyouClient`，其做法的代码如下：       
-         
-             
-        (function(ns){        
-	        .....         
-        })(xxx.yyy)    
-    
-    
-    
-## 3. url参数说明
-在嵌入url和引入js后，需要为小友指定必要参数。通过在url后追加key-value形式的参数，实现js与小友url之间的关联。
+## 2. 获取AI分析开关和热词时间戳
 
-* 参数`username`：`必选参数`，做为IM登录用户，传入能标识用户在友互通的唯一的字符串
-* 参数`app`：`必选参数`，在IM上注册的应用ID
-* 参数`etp`：`必选参数`，在IM上注册的企业ID
-* 参数`clientId`：`必选参数`，注册应用得到的对应的clientId
-* 参数`clientSecret`：`必选参数`，注册应用得到的对应的clientSecret
-* 参数`apiKey`：`必选参数`，做为开通小友时给用户分配的唯一Key
-* 参数`xiaoyouClient`：`必选参数`，带命名空间的xiaoyouClient对象全称（例如：window.xiaoyouClient或xx.xxx.xiaoyouClient）。    
-    xiaoyouClient默认是在全局的，即通过window.xiaoyouClient访问。    
-    为避免全局污染，开发者可自行更改window为自己的命名空间。
+## 3. 获取并注入热词
+
+## 4. 解析处理AI分析结果
     
-## 4. 实现服务唤醒     
+## 5. 实现服务唤醒
 小友js SDK中的xiaoyouClient对象是开发者实现小友功能的js对象。小友通过xiaoyouClient对象提供来事件注册机制，并提供一些事件（例如：wake）供开发者注册回调到自己到方式内。    
 示例代码：    
          
