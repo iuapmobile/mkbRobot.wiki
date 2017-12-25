@@ -13,6 +13,19 @@
 # 集成步骤
 ## 1. 初始化SDK时传入apiKey
     
+    YYIMChat.initSDK({
+        app: '', //appId
+        etp: '', //etpId
+        wsurl: 'im.yonyou.com', //websocket Url
+        wsport: 5227, //websocket port 5227/5222/5225
+        hbport: 7075, //httpbind  port 7075/7070
+        servlet: 'https://im.yonyou.com/', //rest Url
+        flash_swf_url: 'xxx/x/Moxie.swf', //flash 上传 swf文件位置
+        logEnable: true, //client log
+        clientMark: 'web', //client mark 'web' or 'pc'
+        apiKey: '' //AI平台生成的apiKey
+    });
+    
 ## 2. 获取AI分析开关和热词时间戳
 
 ## 3. 获取并注入热词
