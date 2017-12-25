@@ -42,7 +42,7 @@ bot问答
   * #### Web端集成方案
     * [URL集成](https://github.com/iuapmobile/mkbRobot/wiki/URL%E9%9B%86%E6%88%90)
     * [React组件集成](https://github.com/iuapmobile/mkbRobot/wiki/React%E7%BB%84%E4%BB%B6%E9%9B%86%E6%88%90)
-
+    * [SDK集成](https://github.com/iuapmobile/mkbRobot/wiki/SDK%E9%9B%86%E6%88%90)
 
 
 
