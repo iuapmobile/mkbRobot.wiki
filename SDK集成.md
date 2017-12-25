@@ -26,15 +26,8 @@
         apiKey: '' //AI平台生成的apiKey
     });
     
-## 2. 获取AI分析开关和热词时间戳
-调用YYIMChat.getProfile可获取intelligentWordsTime、intelligentable，请自行缓存
-* intelligentable：AI分析的开关，发送AI分析消息之前判断开关是否启用
-* intelligentWordsTime：热词更新的时间戳，每次登录之后校对热词时间戳，以判断是否更新热词到本地缓存
-
-## 3. 获取并注入热词
-首次或者时间戳改变可使用YYIMChat.getAIWords({apiKey:''})获取热词，并通过YYAIAbility.setDictionaries(['热词1','热词2'])设置热词，此时发送文本消息时就会根据的热词对文本消息进行简单过滤
-
-## 4. 解析处理AI分析结果
+    
+## 2. 解析处理AI分析结果
 AI分析结果会以小友说话及透传的方式发送给对应的客户端
 * 和小友对话：以小友说话的方式发送给客户端AI分析的结果
 * 小友作为旁观者：以透传消息的方式发给客户端AI分析的结果
