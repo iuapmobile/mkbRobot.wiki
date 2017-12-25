@@ -72,6 +72,7 @@ AI分析结果会以小友说话及透传的方式发送给对应的客户端
 * 其中qtype为用户在AI平台定义的类型
 
 ## 5. 实现服务唤醒
+根据AI分析的结果调用对应的服务打开方法
 
    代码说明：         
 * 消息content的结构是开发者在`小友后台唤醒定制`中定义的，定义入口[点击这里](https://aiserver.yonyoucloud.com/kb/mkb2/login.html),使用自己的账号和密码登陆即可，具体可以参见[这里](https://github.com/iuapmobile/mkbRobot/wiki/%E5%B0%8F%E5%8F%8B%E8%AF%AD%E4%B9%89%E5%94%A4%E9%86%92%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)。
