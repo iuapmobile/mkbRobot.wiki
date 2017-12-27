@@ -17,6 +17,9 @@ https://aiserver.yonyoucloud.com/kb/mkb/addQA
 * kbid : 可选，正整型，知识库id，将知识录入哪一个知识库。用户可以自定义多个知识库。    
            取值范围1、2、3、4...，没有该字段则默认取值1，表示默认的第一个知识库。
 * istop : 可选，取值范围0或1，表示是否置顶，设置置顶为1，取消置顶为0
+* domain : 可选，领域，例如：云平台
+* product : 可选，产品：集成平台
+* subproduct : 可选，子产品，例如：ESB
 * ext_scope : 可选，取值范围是 personinside 或 “”，该参数不存在或为空串，表示全员可见，该参数为personinside，表示仅内部人员可见
     
 ### 返回值
