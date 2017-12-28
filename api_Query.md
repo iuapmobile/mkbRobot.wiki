@@ -72,7 +72,7 @@ https://aiserver.yonyoucloud.com/kb/mkb/s
     * `code`,机器人回复的状态码，取值范围10000|20000，默认没有，代表文本类型的回答，即等价于10000。10000代表本次回复是文本类型的回答，text是回答的内容；20000代表本次回答是一个链接（url）类型的回答，text是显示回答，这时会有一个url字段表示链接地址    
     * `url`，`可选`，一个链接地址，ktype为url时，此时code为20000时，才会出现该字段   
     * `kbid`，`可选`，取值范围非负整数，目前取值为0、1,0表示非用户定义的知识库，1代表用户定义的第一个知识库（后续版本支持用户自定义多个知识库）   
-    * `scene`，`条件性返回`，即当`ktype`为`scene`时，才会有该字段。表明这是一个意图场景的回复。`scene`的结构和说明[点击这里查看scene结构说明](http://www.baidu.com)        
+    * `scene`，`条件性返回`，即当`ktype`为`scene`时，才会有该字段。表明这是一个意图场景的回复。`scene`的结构和说明[点击这里查看scene结构说明](https://github.com/iuapmobile/mkbRobot/wiki/api_Query_Return_Scene)        
     * `qtype`，`可选`，当ktype为command时生效。qtype代表用户定义的命令类型，取值范围由用户自定义，可随意定制。例如可以定义为openApp、callPhone等等，用户代码负责解释这些值的具体含义（建议，用户在定义qtype时有统一的含义，避免给编程带来麻烦）。
     * `qtype`，`可选`，当ktype为command时生效。qtype代表用户定义的命令类型，取值范围由用户自定义，可随意定制。例如可以定义为openApp、callPhone等等，用户代码负责解释这些值的具体含义（建议，用户在定义qtype时有统一的含义，避免给编程带来麻烦）。           
 * response.docs代表机器人根据问题做出的推荐内容      
