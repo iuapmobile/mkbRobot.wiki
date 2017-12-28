@@ -100,15 +100,6 @@ response详细结构说明如下：
              服务管理等相关知识和技术。",
             "url": "http://ncc-ys-prod-oss-01.oss-cn-A8%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.pdf"
         },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:24.0",
-            "author": "刘志鹏",
-            "updateTime": "2017-06-26 10:40:24.0",
-            "id": "275e211c-6faa-400a-b2b4-5bb7bab66cf0",
-            "title": "某某机械移动案例",
-            "descript": "此文档从项目背景、架构模式、部署模式、\n功能模式、代码等各个方面对整个移动案例进行\n分析",
-            "url": "http://ncc-ys-prod-oss-01.com
-        },{
             "descriptImg": "http://123.103.9.204:8081/portal/upload/doc/20161025/20161025144451038.jpg",
             "createTime": "2017-06-26 11:25:00.0",
             "author": "",
@@ -140,24 +131,6 @@ response详细结构说明如下：
             "url": "http://ncc-ys-prod-oss-01.oss-cn-beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%"
         },{
             "descriptImg": "",
-            "createTime": "2017-06-26 10:40:22.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:22.0",
-            "id": "fc753d54-2ed3-4c85-ad9c-5ba432a9247b",
-            "title": "EMM2.7环境搭建-windows",
-            "descript": "介绍关于MA V2.7中间件MA的安装、部署、配置等。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-%E5%8F%B0/EMM2.7%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA-windows.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:20.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:20.0",
-            "id": "eb40adda-838a-42c3-96c6-ebfed2f7eafd",
-            "title": "用友iuap mobileV3.0孵化版发布说明",
-            "descript": "介绍iUAP mobile v3.0孵化板的平台的用途、特性、组件以及主要功能。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E.pdf"
-        },{
-            "descriptImg": "",
             "createTime": "2017-06-26 10:40:21.0",
             "author": "田维通",
             "updateTime": "2017-06-26 10:40:21.0",
@@ -166,115 +139,6 @@ response详细结构说明如下：
             "descript": "介绍关于MA的用途、产品定位、平台特性、应用开发方式、技术架构、运维部署、日志管理、多版本管理、应用集成等相
                     关信息。",
             "url": "http://ncc-ys-prod-oss-01.oss-cn-BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/MA%E4%BB%8B%E7%BB%8D.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 11:25:00.0",
-            "author": "",
-            "updateTime": "2017-06-26 11:25:00.0",
-            "id": "d2ed4084-e532-45eb-b300-af7a7d0c3d5b",
-            "title": "移动平台小知识问答【第一季】",
-            "descript": "Summer框架不支持可视化预览，为什么要通过Chrome进行查看页面？智能代码提示相比很多IDE功能有些弱？请问除了支
-                     持打包加原生壳并且有部分现成的UI组件可以通过Cordova跟原生交互外还有什么优势？",
-            "url": "http://mobile.yyuap.com/UAPMobile/new/static/instruction.html? a8b6337b000c.md"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:41.0",
-            "author": "王爱熙",
-            "updateTime": "2017-06-26 10:40:41.0",
-            "id": "24ed266a-cc92-463b-aba9-ee6f0d001527",
-            "title": "用友云表单V2.0发布说明",
-            "descript": "此文档对用友云表单进行了简单概述，并对版本修订、产品特性、产品范围、产品主要功能进行了简要的描述。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-8%E5%8D%95V2.0%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:42.0",
-            "author": "王爱熙",
-            "updateTime": "2017-06-26 10:40:42.0",
-            "id": "6885e509-272e-47b6-9c5e-f75d0ccec2d1",
-            "title": "云表单V2.0",
-            "descript": "此文档主要介绍了云表单的版本修订内容、产品特性、产品范围、产品主要功能和在移动端的显示设置。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn- A%91%E8%A1%A8%E5%8D%95V2.0.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:20.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:20.0",
-            "id": "ba903e0e-7001-49f9-97f3-4d510f9b2c8c",
-            "title": "iUAP Mobile V2.7 发版说明（企业移动管理）",
-            "descript": "介绍iUAP mobile v2.7平台关于EMM Server的用途、特性、组件以及主要功能。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-beijing.aliyuncs.com/%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/iUAP%20Mobile%20V2.7%20%E5%8F%91%E7%89%88%E8%AF%B4%E6%98%8E%EF%BC%88%E4%BC%81%E4%B8%9A%E7%A7%BB%E5%8A%A8%E7%AE%A1%E7%90%86%EF%BC%89.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:23.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:23.0",
-            "id": "0b7da8e7-54e3-4f08-b12c-4c16df9f0cbb",
-            "title": "UAPV6-移动应用平台开发step by step",
-            "descript": "介绍关于DSL项目的开发流程、打包流程,相关Api、UI设计规范等。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-beijing.aliyuncs.com/%E76- %E5%8F%91step%20by%20step.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:21.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:21.0",
-            "id": "a26cf666-4069-4a29-ab9a-296f00986e51",
-            "title": "iuapMobile平台介绍",
-            "descript": "介绍关于iUAP Mobile平台发展趋势以及技术架构、业务集成、可扩展性等相关技术。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn- E5%8F%B0/iuapMobile%E5%B9%B3%E5%8F%B0%E4%BB%8B%E7%BB%8D.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:20.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:20.0",
-            "id": "3b38166f-51e3-4001-b320-70e4994638e5",
-            "title": "iUAP Mobile V2.7 发版说明（移动开发平台 BuildServer）",
-            "descript": "介绍iUAP mobile v2.7平台关于Build Server的用途、特性、组件以及主要功能。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-ildServer%EF%BC%89.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:20.0",
-            "author": "田维通",
-            "updateTime": "2017-06-26 10:40:20.0",
-            "id": "1d65749c-0c54-4e52-97d6-2d4233d259b9",
-            "title": "iUAP_Mobile_V2.7_发版说明（移动开发平台_IDE）",
-            "descript": "介绍iUAP mobile v2.7平台关于移动开发工具(iUAP Mobile Studio)的用途、特性、组件以及主要功能。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-BB%E5%8A%A8%E5%BC%80%E5%8F%91%E5%B9%B3%E5%8F%B0_IDE%EF%BC%89--.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:42.0",
-            "author": "王爱熙",
-            "updateTime": "2017-06-26 10:40:42.0",
-            "id": "44ebf0c2-36b6-410c-ac81-2893dd81e2c8",
-            "title": "iuap 云表单 V2_0 孵化版 产品总结报告",
-            "descript": "此文档介绍了云表单的架构、关键特性、业务模式、关键功能和目标规划",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-BB%93%E6%8A%A5%E5%91%8A.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:41.0",
-            "author": "王爱熙",
-            "updateTime": "2017-06-26 10:40:41.0",
-            "id": "eeca96db-f22c-4972-9081-db72b7a4f3cd",
-            "title": "iuap 云表单 v2_0 孵化版 操作手册 ",
-            "descript": "此文档是对云表单的一个详细描述。包括产品概念、特性、功能点以及具体的操作过程。",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-%86%8C%20.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:38.0",
-            "author": "张毫",
-            "updateTime": "2017-06-26 10:40:38.0",
-            "id": "fd3062a6-2960-46e3-861e-8a352954964c",
-            "title": "2017集成平台产品总体介绍V2.0",
-            "descript": "主要说明了在2017年中集成平台的变化",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-B%8B%E7%BB%8DV2.0.pdf"
-        },{
-            "descriptImg": "",
-            "createTime": "2017-06-26 10:40:26.0",
-            "author": "刘志鹏",
-            "updateTime": "2017-06-26 10:40:26.0",
-            "id": "fe4e1371-6a9b-4752-8b04-1db83ce9a7d0",
-            "title": "008_iuap mobile_EMM",
-            "descript": "本文档介绍了EMM即企业移动管理，包含的内容有应用管理、用户管理、内容管理、策略管理等到",
-            "url": "http://ncc-ys-prod-oss-01.oss-cn-E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0/008_iuap%20mobile_EMM.pdf"
         }],
         "numFound": 252,
         "start": 0
